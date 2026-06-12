@@ -12,7 +12,7 @@ A full stack MERN application with AI-based job recommendations.
 ## Setup
 ```bash
 # Clone repo
-git clone https://github.com/yourusername/smarthire.git
+git clone https://github.com/AshmitaSusanChoppala/SmartHire.git
 
 # Install server dependencies
 cd server && npm install
